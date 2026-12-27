@@ -11,6 +11,16 @@ Skills para agentes de IA, en español, sobre Blender, tracking de cámara y vis
 
 ## Instalación
 
+### En la app de Claude (otra cuenta)
+
+1. Activa la ejecución de código en los ajustes de la cuenta.
+2. Descarga los ZIP de `para-claude/`. Hay uno por skill; no los descomprimas.
+3. Ve a [claude.ai/plugins](https://claude.ai/plugins), pulsa «Add» y luego «Upload plugin». Sube cada ZIP por separado.
+
+Si los menús han cambiado, mira [la ayuda de Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### En agentes de programación
+
 Copia las carpetas de `skills/` donde las busque tu agente. Las rutas pueden cambiar entre versiones; compruébalas en su documentación.
 
 | Agente | Carpeta en tu proyecto |
@@ -21,6 +31,8 @@ Copia las carpetas de `skills/` donde las busque tu agente. Las rutas pueden cam
 | GitHub Copilot | `.github/skills/` |
 
 **Un chat sin soporte de skills:** adjunta el `SKILL.md` y los archivos de `references/` y `scripts/` que mencione, y escribe: «Sigue estas instrucciones para lo que te voy a pedir». Los scripts solo funcionarán si esa IA puede ejecutar código; si no, ejecútalos tú.
+
+Si cambias una skill, vuelve a generar su ZIP: `cd skills && zip -r ../para-claude/NOMBRE.zip NOMBRE` (borra antes el antiguo).
 
 ## Requisitos
 
