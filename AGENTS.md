@@ -1,6 +1,6 @@
 # Instrucciones para agentes
 
-Este repo contiene skills en `skills/<nombre>/SKILL.md`. Si la tarea encaja con una, lee su `SKILL.md` entero antes de empezar y abre `references/` o `scripts/` solo cuando lo indique.
+Las skills están en `mias/<nombre>/SKILL.md`, `no-mias/ig-reel/SKILL.md` y `no-mias/touchdesigner/skills/<nombre>/SKILL.md`. Si la tarea encaja con una, lee su `SKILL.md` entero antes de empezar y abre `references/` o `scripts/` solo cuando lo indique.
 
 | Tarea | Skill |
 |---|---|
@@ -8,6 +8,8 @@ Este repo contiene skills en `skills/<nombre>/SKILL.md`. Si la tarea encaja con 
 | Convertir un sitio grabado en vídeo en un modelo 3D con sus texturas | `video-a-3d-real` |
 | Integrar un visual 3D en un vídeo real: recorte, luz, efectos | `visual-en-video` |
 | Iluminar, ajustar el compositor o hacer renders de prueba en Blender | `iluminacion-postpro-blender` |
+| Escribir el guion, el hook o los textos de un reel de Instagram | `ig-reel` |
+| Cualquier cosa en TouchDesigner | `td-general` primero; ella indica las demás |
 
 ## Equivalencias
 
