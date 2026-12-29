@@ -24,6 +24,19 @@ En [`no-mias/`](no-mias/) hay skills de otras personas que uso. Cada una mantien
 
 ## Instalación
 
+### En otra sesión de Claude Code
+
+Lo más rápido: abre este repo en la sesión y Claude carga las skills de `.claude/skills/`. En Windows usa mejor la otra forma, porque esa carpeta son enlaces simbólicos.
+
+Para tenerlas en todos tus proyectos, escribe en Claude Code:
+
+```
+/plugin marketplace add AEttenn23/skills-visuales
+/plugin install mias@skills-visuales
+/plugin install ig-reel@skills-visuales
+/plugin install touchdesigner@skills-visuales
+```
+
 ### En la app de Claude (otra cuenta)
 
 1. Activa la ejecución de código en los ajustes de la cuenta.

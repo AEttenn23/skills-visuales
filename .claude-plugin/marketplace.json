@@ -1,0 +1,26 @@
+{
+  "name": "skills-visuales",
+  "owner": { "name": "AEttenn23", "url": "https://github.com/AEttenn23" },
+  "metadata": { "description": "Skills de Blender, tracking, visuales en vídeo real, TouchDesigner y reels" },
+  "plugins": [
+    {
+      "name": "mias",
+      "description": "Cámara real a Blender, vídeo a 3D, visuales en vídeo real e iluminación en Blender",
+      "source": "./",
+      "strict": false,
+      "skills": ["./mias/camara-real-a-blender", "./mias/video-a-3d-real", "./mias/visual-en-video", "./mias/iluminacion-postpro-blender"]
+    },
+    {
+      "name": "ig-reel",
+      "description": "Guiones y hooks para reels, de Jake Schincariol (MIT)",
+      "source": "./",
+      "strict": false,
+      "skills": ["./no-mias/ig-reel"]
+    },
+    {
+      "name": "touchdesigner",
+      "description": "19 skills y conexión con TouchDesigner, de Derivative Inc.",
+      "source": "./no-mias/touchdesigner"
+    }
+  ]
+}
